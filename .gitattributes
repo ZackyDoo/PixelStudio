@@ -1,0 +1,6 @@
+* text=auto eol=lf
+/media export-ignore
+/tests export-ignore
+/examples export-ignore
+/project.godot export-ignore
+/downloads export-ignore
